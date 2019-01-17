@@ -14,15 +14,6 @@ The following events are tracked in the following form `( category, action, labe
 `('DefaultReply', defaultSpeakToYes, chat.language)`
 
 
-`('Interaction', 'Like-Button', chat.language)`
-
-`('Interaction', 'CompanyDetailsFull', chat.language)`
-
-`('Interaction', 'AboutServiceFull', chat.language)`
-
-`('Interaction', 'Conversation', chat.language)`
-
-
 `('Analytics', 'Allowed', chat.language)`
 
 `('Analytics', 'Denied', chat.language)`
@@ -35,7 +26,17 @@ The following events are tracked in the following form `( category, action, labe
 `('Report', 'Media', report.headline)`
 
 
-`('Sharing', 'Payload', chat.language)`
+
+`('Interaction', 'Like-Button', chat.language)`
+
+`('Interaction', 'CompanyDetailsFull', chat.language)`
+
+`('Interaction', 'AboutServiceFull', chat.language)`
+
+`('Interaction', 'Conversation', chat.language)`
+
+`('Interaction', 'Sharing', chat.language)`
+
 
 
 `('Subscription', 'Show options', chat.language)`
